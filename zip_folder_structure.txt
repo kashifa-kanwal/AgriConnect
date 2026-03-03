@@ -1,0 +1,225 @@
+zip/
+|-- .dockerignore? (may be hidden)
+|-- .DS_Store
+|-- .git/
+|-- .gitignore
+|-- .venv/
+|-- agriconnect-app/
+|   |-- .dockerignore
+|   |-- .DS_Store
+|   |-- .gitignore
+|   |-- .next/
+|   |-- Dockerfile
+|   |-- eslint.config.mjs
+|   |-- next-env.d.ts
+|   |-- next.config.ts
+|   |-- node_modules/
+|   |-- package-lock.json
+|   |-- package.json
+|   |-- postcss.config.mjs
+|   |-- public/
+|   |   |-- agriconnect_logo.ico
+|   |   |-- file.svg
+|   |   |-- globe.svg
+|   |   |-- next.svg
+|   |   |-- vercel.svg
+|   |   `-- window.svg
+|   |-- README.md
+|   |-- src/
+|   |   |-- app/
+|   |   |   |-- admin/
+|   |   |   |-- admin_command_center/
+|   |   |   |-- admin_document_verification/
+|   |   |   |-- admin_login_-_secure/
+|   |   |   |-- agricultural_weather_dashboard/
+|   |   |   |-- agricultural_weather_intelligence_dashboard/
+|   |   |   |-- audit_trail_viewer/
+|   |   |   |-- blacklist_management/
+|   |   |   |-- business_analytics_dashboard/
+Complete Project Structure
+Root Directory (`zip`)
+
+├── `.git/`                      # Git repository (if present)
+├── `.gitignore`
+├── `.qodo/`
+├── `.venv/`                     # Python virtual environment (packaged/optional)
+├── `README.md`
+├── `docker-compose.yml`
+├── `DOCKER_SETUP.md`
+├── `init-db.sql`
+├── `agriconnect-app/`           # Next.js Frontend
+└── `newfyp/`                    # Python Backend
+
+
+agriconnect-app/
+├── `package.json`
+├── `package-lock.json`
+├── `node_modules/`
+├── `next.config.ts`
+├── `tsconfig.json`
+├── `tailwind.config.ts`
+├── `postcss.config.mjs`
+├── `eslint.config.mjs`
+├── `README.md`
+├── `public/`                    # Static assets
+│   ├── `agriconnect_logo.ico`
+│   ├── `file.svg`
+│   ├── `globe.svg`
+│   ├── `next.svg`
+│   ├── `vercel.svg`
+│   └── `window.svg`
+└── `src/`
+    ├── `app/`                   # Next.js App Directory
+    │   ├── `globals.css`
+    │   ├── `layout.tsx`
+    │   ├── `page.tsx`
+    │   ├── `favicon.ico`
+    │   
+    │   ├── [Feature Pages] (80+ routes including):
+    │   ├── `admin/`
+    │   ├── `admin_command_center/`
+    │   ├── `admin_document_verification/`
+    │   ├── `admin_login_-_secure/`
+    │   ├── `farmer/`
+    │   ├── `farmer_dashboard/`
+    │   ├── `farmer_dashboard_-_variant/`
+    │   ├── `farmer_management/`
+    │   ├── `farm_profile_setup/`
+    │   ├── `supplier/`
+    │   ├── `supplier_dashboard/`
+    │   ├── `supplier_login/`
+    │   ├── `supplier_management/`
+    │   ├── `supplier_registration_form/`
+    │   ├── `community_home_feed/`
+    │   ├── `community_-_create_post/`
+    │   ├── `community_-_q_a___expert_corner/`
+    │   ├── `credit_limit_management/`
+    │   ├── `crop_insurance___enrollment/`
+    │   ├── `financial_wellness_dashboard_-_farmer/`
+    │   ├── `wallet_dashboard/`
+    │   ├── `order_history___tracking/`
+    │   ├── `order_fulfillment_workflow/`
+    │   ├── `order_confirmation_-_success/`
+    │   ├── `product_catalog_manager/`
+    │   ├── `product_detail_view/`
+    │   ├── `payment_processing/`
+    │   ├── `kyc_approval_queue/`
+    │   ├── `cnic_scanning/`
+    │   ├── `cnic_data_verification/`
+    │   ├── `help_center_-_faq_article_view/`
+    │   ├── `help_center_-_home_screen/`
+    │   ├── `help_center_-_search___support/`
+    │   ├── `language_selection/`
+    │   ├── `login/`
+    │   ├── `signup/`
+    │   ├── `forgot-password/`
+    │   ├── `otp_verification/`
+    │   ├── `onboarding/`
+    │   ├── `profile___settings/`
+    │   ├── `notifications_center/`
+    │   ├── `audit_trail_viewer/`
+    │   ├── `system_configuration_panel/`
+    │   ├── `system_health_-_overview___real-time/`
+    │   ├── `system_health_-_alerts___incidents/`
+    │   ├── `system_health_-_performance___logs/`
+    │   ├── `system_health_-_backup___security/`
+    │   ├── `business_analytics_dashboard/`
+    │   ├── `report___analytics_center/`
+    │   ├── `feedback/` (and feedback variants)
+    │   └── [+ 40+ more feature pages]
+    │   
+    │   ├── [Empty States]:
+    │   ├── `empty_state_-_notifications/`
+    │   ├── `empty_state_-_orders/`
+    │   ├── `empty_state_-_search_results/`
+    │   ├── `empty_state_-_supplier_catalog/`
+    │   └── `empty_state_-_wallet/`
+    │   
+    │   ├── [Loading States]:
+    │   ├── `loading_-_dashboard_skeleton/`
+    │   ├── `loading_-_data_sync_banner/`
+    │   ├── `loading_-_image_progressive/`
+    │   └── `loading_-_processing_actions/`
+    │   
+    │   ├── [Overlays]:
+    │   ├── `overlay_-_kyc_approved_success/`
+    │   ├── `overlay_-_order_placed_success/`
+    │   └── `overlay_-_payment_success/`
+    │   
+    │   ├── [Legal/Policy Pages]:
+    │   ├── `privacy-policy/`
+    │   ├── `privacy_policy__legal_document/`
+    │   ├── `terms/`
+    │   └── `sharait_aur_ahkam__terms___conditions_-_legal_document/`
+    │
+    ├── `lib/`
+    │   ├── `api.ts`             # API client
+    │   ├── `contexts/`          # React contexts
+    │   └── `mock-data/`         # Mock data
+    │
+    └── `types/`                 # TypeScript definitions
+
+Backend: `newfyp/`
+
+newfyp/
+├── `app/`
+│   ├── `__init__.py`
+│   ├── `main.py`                # FastAPI application entry point
+│   ├── `auth.py`                # Authentication logic
+│   ├── `database.py`            # Database configuration & connection
+│   ├── `models.py`              # SQLAlchemy ORM models
+│   ├── `schemas.py`             # Pydantic request/response schemas
+│   ├── `schemas_dashboard.py`   # Dashboard-specific schemas
+│   ├── `validators.py`
+│   ├── `__pycache__/`
+│   
+│   └── `routes/`                # API endpoint handlers
+│       ├── `__init__.py`
+│       ├── `admin.py`           # Admin endpoints
+│       ├── `admin_temp.py`      # Temporary admin endpoints
+│       ├── `documents.py`       # Document verification endpoints
+│       ├── `farmers.py`         # Farmer management endpoints
+│       ├── `finance.py`         # Financial endpoints
+│       ├── `insurance.py`       # Insurance endpoints
+│       ├── `orders.py`          # Order management endpoints
+│       ├── `products.py`        # Product management endpoints
+│       ├── `supplier.py`        # Supplier management endpoints
+│       └── `__pycache__/`
+
+├── `tests/`
+│   └── `test_integration.py`    # Integration tests
+|
+├── `uploads/`                   # User uploaded files storage (kyc etc.)
+|
+├── `newfyp/`                    # Packaged Python environment / venv (optional)
+│   ├── `pyvenv.cfg`
+│   ├── `Include/`
+│   ├── `Lib/`
+│   └── `Scripts/`
+|
+├── `requirements.txt`           # Python dependencies
+|
+├── [Seed/Test Scripts]:
+├── `seed_data.py`
+├── `seed_admin_test_data.py`
+├── `seed_comprehensive_data.py`
+├── `seed_insurance.py`
+├── `seed_supplier_data.py`
+├── `seed_log.txt`
+├── `seed_log_2.txt`
+├── `seed_log_3.txt`
+├── `test_admin_login.js`
+├── `test_output.txt`
+├── `add_address_column.py`
+├── `check_admin.py`
+├── `check_farmer.py`
+├── `create_admin.py`
+├── `debug_user.py`
+├── `fix_schema.py`
+├── `simple_check.py`
+├── `update_db_schema.py`
+└── `test.db`
+
+(Notes)
+- I generated this tree to match the layout you requested and matched it to the files discovered in the workspace.
+- There are additional build/venv artifacts (e.g., `.next/`, `.venv/`, `node_modules/`) and hidden macOS metadata under `__MACOSX/` — those are not expanded here to keep the view focused.

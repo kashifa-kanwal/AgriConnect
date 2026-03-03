@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(psql:*)",
+      "Bash(brew services list:*)",
+      "Bash(pg_isready:*)",
+      "Bash(node --version:*)",
+      "Bash(npm --version)",
+      "Bash(createdb:*)",
+      "Bash(pip install:*)",
+      "Bash(npm install:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)",
+      "Bash(uvicorn app.main:app:*)",
+      "Bash(npm run dev:*)",
+      "Bash(chmod:*)",
+      "Bash(brew list:*)",
+      "Bash(export PATH=\"/opt/homebrew/Cellar/node/25.2.0/bin:$PATH\")",
+      "Bash(curl:*)",
+      "Bash(docker:*)",
+      "Bash(docker-compose:*)",
+      "Bash(brew services start:*)",
+      "Bash(export PATH=\"/opt/homebrew/opt/node@20/bin:$PATH\")",
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(grep:*)",
+      "Bash(source newfyp/bin/activate)"
+    ]
+  }
+}

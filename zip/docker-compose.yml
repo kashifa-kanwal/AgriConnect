@@ -1,0 +1,66 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  db:
+    image: postgres:14-alpine
+    container_name: agriconnect-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+      POSTGRES_DB: bnpl
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d bnpl"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - agriconnect-network
+
+  # FastAPI Backend
+  backend:
+    build:
+      context: ./newfyp
+      dockerfile: Dockerfile
+    container_name: agriconnect-backend
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres123@db:5432/bnpl
+      SECRET_KEY: agriconnect-secret-key-change-in-production
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - backend_uploads:/app/uploads
+    restart: unless-stopped
+    networks:
+      - agriconnect-network
+
+  # Next.js Frontend
+  frontend:
+    build:
+      context: ./agriconnect-app
+      dockerfile: Dockerfile
+    container_name: agriconnect-frontend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - agriconnect-network
+
+volumes:
+  postgres_data:
+  backend_uploads:
+
+networks:
+  agriconnect-network:
+    driver: bridge
